@@ -1,11 +1,233 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- CHANGE: page title shown in the browser tab -->
+  <title>BrewCorner | Coffee Shop</title>
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-    
+
+  <!-- ===================== NAVBAR ===================== -->
+  <nav class="navbar">
+    <div class="container navbar__inner">
+      <!-- CHANGE: your shop name / logo text (or replace with <img src="images/logo.png" alt="Logo">) -->
+      <a href="#home" class="logo">☕ BrewCorner</a>
+
+      <!-- CHANGE: menu link names. The href must match a section id below -->
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ===================== HERO / BANNER ===================== -->
+  <!-- CHANGE BACKGROUND PICTURE: open style.css and edit ".hero" -> background-image url(...) -->
+  <header class="hero" id="home">
+    <!-- CHANGE: small yellow text above the heading -->
+    <p class="hero__tag">FRESHLY ROASTED, DAILY</p>
+
+    <!-- CHANGE: main heading (use <br> for a line break) -->
+    <h1>Your Perfect Cup Of Coffee<br />Starts Here</h1>
+
+    <!-- CHANGE: sub text under the heading -->
+    <p class="hero__text">
+      Handcrafted coffee to make your everyday mornings a little more special.
+    </p>
+
+    <!-- CHANGE: button text and link -->
+    <a href="#menu" class="btn">Order Now</a>
+  </header>
+
+  <!-- ===================== ABOUT (2 column grid) ===================== -->
+  <section class="container about" id="about">
+    <!-- CHANGE PICTURE: replace images/about.jpg with your own image file name -->
+    <img src="images/about.jpg" alt="Coffee brewing" class="about__img" />
+
+    <div class="about__content">
+      <!-- CHANGE: section heading -->
+      <h2>Our Story</h2>
+
+      <!-- CHANGE: both paragraphs -->
+      <p>
+        Since 2018, BrewCorner has been sourcing the finest coffee beans,
+        roasting them our own way, and bringing them straight to your cup.
+      </p>
+      <p>Every cup carries care, love, and years of experience behind it.</p>
+
+      <!-- CHANGE: button text and link -->
+      <a href="#menu" class="btn">Explore Menu</a>
+    </div>
+  </section>
+
+  <!-- ===================== MENU (4 cards) ===================== -->
+  <section class="menu" id="menu">
+    <div class="container">
+      <div class="section-head">
+        <!-- CHANGE: small label + heading -->
+        <span class="label">OUR MENU</span>
+        <h2>Popular Picks</h2>
+      </div>
+
+      <div class="cards">
+        <!-- CARD 1 -->
+        <!-- CHANGE: icon (emoji) OR use <img src="images/espresso.png" alt="Espresso" class="card__img"> -->
+        <article class="card">
+          <div class="card__icon">☕</div>
+          <h3>Espresso</h3>
+          <p>Bold and strong, made for true<br />coffee lovers.</p>
+          <span class="price">$3.50</span>
+        </article>
+
+        <!-- CARD 2 -->
+        <article class="card">
+          <div class="card__icon">🥛</div>
+          <h3>Cappuccino</h3>
+          <p>The perfect balance of espresso<br />and milk foam.</p>
+          <span class="price">$4.00</span>
+        </article>
+
+        <!-- CARD 3 -->
+        <article class="card">
+          <div class="card__icon">🧊</div>
+          <h3>Cold Brew</h3>
+          <p>A cool, refreshing cup for a hot<br />day.</p>
+          <span class="price">$4.50</span>
+        </article>
+
+        <!-- CARD 4 -->
+        <article class="card">
+          <div class="card__icon">🍫</div>
+          <h3>Mocha</h3>
+          <p>A rich blend of chocolate and<br />coffee.</p>
+          <span class="price">$5.00</span>
+        </article>
+        <!-- TO ADD MORE: copy one <article class="card"> block and paste it here -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FEATURES (3 columns) ===================== -->
+  <section class="features">
+    <div class="container">
+      <div class="section-head">
+        <span class="label">WHY US</span>
+        <h2>What Makes Us Different</h2>
+      </div>
+
+      <div class="features__grid">
+        <!-- FEATURE 1 -->
+        <!-- CHANGE: emoji icon, title, and text -->
+        <div class="feature">
+          <div class="feature__icon">🌱</div>
+          <h3>Fresh Beans</h3>
+          <p>Coffee made fresh from beans, every single day.</p>
+        </div>
+
+        <!-- FEATURE 2 -->
+        <div class="feature">
+          <div class="feature__icon">🚚</div>
+          <h3>Fast Delivery</h3>
+          <p>Delivered within 30 minutes of ordering.</p>
+        </div>
+
+        <!-- FEATURE 3 -->
+        <div class="feature">
+          <div class="feature__icon">💛</div>
+          <h3>Made With Love</h3>
+          <p>Every cup is made with our care and love.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== OPENING HOURS TABLE ===================== -->
+  <section class="hours">
+    <div class="container">
+      <div class="section-head">
+        <span class="label">OPENING HOURS</span>
+        <h2>When We're Open</h2>
+      </div>
+
+      <table class="hours__table">
+        <thead>
+          <tr>
+            <th>Day</th>
+            <th>Hours</th>
+          </tr>
+        </thead>
+        <!-- CHANGE: days and times. To add a row, copy one <tr>...</tr> -->
+        <tbody>
+          <tr><td>Monday - Friday</td><td>7:00 AM - 9:00 PM</td></tr>
+          <tr><td>Saturday</td><td>8:00 AM - 10:00 PM</td></tr>
+          <tr><td>Sunday</td><td>8:00 AM - 6:00 PM</td></tr>
+          <tr><td>Public Holidays</td><td>9:00 AM - 4:00 PM</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- ===================== IMAGE + 24/7 BADGE ===================== -->
+  <section class="container showcase">
+    <!-- CHANGE PICTURE: replace images/counter.jpg with your own image file name -->
+    <img src="images/counter.jpg" alt="Coffee shop counter" class="showcase__img" />
+
+    <!-- Round badge on top-right of the picture (position: absolute) -->
+    <!-- CHANGE: big text and small text inside the badge -->
+    <div class="badge">
+      <strong>24/7</strong>
+      <span>OPEN</span>
+    </div>
+
+    <!-- White box on bottom-left of the picture -->
+    <!-- CHANGE: heading and text of the overlay box -->
+    <div class="overlay">
+      <h3>Always Open For You</h3>
+      <p>Craving coffee at 3 AM? We've got you<br />covered, day and night.</p>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer" id="contact">
+    <div class="container footer__top">
+      <div class="footer__col">
+        <!-- CHANGE: shop name and short tagline -->
+        <h4>☕ BrewCorner</h4>
+        <p>Your companion for the best moments of the day.</p>
+      </div>
+
+      <div class="footer__col">
+        <h4>Quick Links</h4>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#menu">Menu</a>
+      </div>
+
+      <div class="footer__col">
+        <!-- CHANGE: your real address, email and phone number -->
+        <h4>Contact</h4>
+        <p>Dhaka, Bangladesh</p>
+        <p>hello@brewcorner.com</p>
+        <p>+880 1XXX-XXXXXX</p>
+      </div>
+    </div>
+
+    <div class="container footer__bottom">
+      <!-- CHANGE: copyright text -->
+      <p>© 2026 BrewCorner. All rights reserved.</p>
+
+      <!-- CHANGE: replace "#" with your social media links -->
+      <div class="socials">
+        <a href="#" aria-label="Facebook">f</a>
+        <a href="#" aria-label="LinkedIn">in</a>
+        <a href="#" aria-label="Instagram">ig</a>
+      </div>
+    </div>
+  </footer>
+
 </body>
 </html>

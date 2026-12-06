@@ -1,0 +1,509 @@
+/* =========================================================
+   BrewCorner - style.css
+   Values below come from your Figma file.
+   Search for "CHANGE" to find the parts you may want to edit.
+   ========================================================= */
+
+/* ---------- COLORS (CHANGE here once, it updates everywhere) ---------- */
+:root {
+  --gold: #e9b44c;        /* buttons, labels, prices */
+  --dark: #2e2622;        /* navbar, footer, headings */
+  --cream: #fbf6ef;       /* page background */
+  --beige: #f1e7d8;       /* menu section background */
+  --text-soft: #5a4f47;   /* paragraph text */
+  --footer-text: #cfc6bb; /* footer text */
+  --social-bg: #443c35;   /* social icon circles */
+  --font: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif; /* CHANGE: font */
+}
+
+/* ---------- RESET ---------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font);
+  background: var(--cream);
+  color: var(--dark);
+  line-height: 1.6;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+}
+
+/* Keeps content centered, 1210px wide like the design */
+.container {
+  width: 100%;
+  max-width: 1210px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* ---------- BUTTON ---------- */
+.btn {
+  display: inline-block;
+  background: var(--gold);
+  color: var(--dark);
+  font-weight: 700;
+  font-size: 15px;
+  padding: 14px 34px;
+  border-radius: 30px;
+  transition: transform 0.2s, opacity 0.2s;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+  opacity: 0.9;
+}
+
+/* ---------- SECTION HEADINGS (small label + big title) ---------- */
+.section-head {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.label {
+  display: block;
+  color: var(--gold);
+  font-size: 13px;
+  letter-spacing: 2px;
+  margin-bottom: 8px;
+}
+
+.section-head h2 {
+  font-size: 34px;
+  font-weight: 700;
+}
+
+/* =========================================================
+   NAVBAR
+   ========================================================= */
+.navbar {
+  background: var(--dark);
+  height: 78px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.navbar__inner {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  color: var(--gold);
+  font-size: 26px;
+  font-weight: 700;
+}
+
+.nav-links {
+  display: flex;
+  gap: 35px;
+}
+
+.nav-links a {
+  color: var(--cream);
+  font-size: 16px;
+  transition: color 0.2s;
+}
+
+.nav-links a:hover {
+  color: var(--gold);
+}
+
+/* =========================================================
+   HERO / BANNER
+   ========================================================= */
+.hero {
+  min-height: 810px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 40px 20px;
+
+  /* CHANGE BACKGROUND PICTURE: put your image in the images folder
+     and change "hero.jpg" below to your file name.
+     The first part (rgba) is the dark layer on top of the picture;
+     make 0.55 smaller for a lighter picture, bigger for darker. */
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)),
+    url("images/hero.jpg") center / cover no-repeat;
+}
+
+.hero__tag {
+  color: var(--gold);
+  font-size: 14px;
+  letter-spacing: 2px;
+  margin-bottom: 14px;
+}
+
+.hero h1 {
+  color: var(--cream);
+  font-size: 52px;
+  font-weight: 700;
+  line-height: 1.2;
+  margin-bottom: 20px;
+}
+
+.hero__text {
+  color: #f0e9dd;
+  font-size: 17px;
+  max-width: 500px;
+  margin-bottom: 25px;
+}
+
+/* =========================================================
+   ABOUT (2 columns)
+   ========================================================= */
+.about {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+  align-items: center;
+  padding-top: 80px;
+  padding-bottom: 80px;
+}
+
+.about__img {
+  width: 100%;
+  height: 386px;
+  object-fit: cover;      /* keeps your picture from stretching */
+  border-radius: 12px;
+}
+
+.about__content h2 {
+  font-size: 30px;
+  font-weight: 700;
+  margin-bottom: 14px;
+}
+
+.about__content p {
+  color: var(--text-soft);
+  font-size: 16px;
+  margin-bottom: 14px;
+}
+
+.about__content .btn {
+  margin-top: 10px;
+}
+
+/* =========================================================
+   MENU (4 cards)
+   ========================================================= */
+.menu {
+  background: var(--beige);
+  padding: 80px 0;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+}
+
+.card {
+  background: #fff;
+  border-radius: 14px;
+  padding: 25px;
+  text-align: center;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+  transition: transform 0.25s;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+}
+
+.card__icon {
+  font-size: 40px;
+  margin-bottom: 8px;
+}
+
+/* If you use a real picture inside a card, give it class="card__img" */
+.card__img {
+  width: 100%;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+.card h3 {
+  font-size: 19px;
+  margin-bottom: 8px;
+}
+
+.card p {
+  font-size: 16px;
+  margin-bottom: 12px;
+}
+
+.price {
+  color: var(--gold);
+  font-size: 18px;
+  font-weight: 700;
+}
+
+/* =========================================================
+   FEATURES (3 columns)
+   ========================================================= */
+.features {
+  padding: 80px 0;
+}
+
+.features__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+.feature {
+  text-align: center;
+  padding: 20px;
+}
+
+.feature__icon {
+  width: 65px;
+  height: 65px;
+  margin: 0 auto 18px;
+  background: var(--dark);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 26px;
+}
+
+.feature h3 {
+  font-size: 18.7px;
+  margin-bottom: 4px;
+}
+
+.feature p {
+  font-size: 16px;
+}
+
+/* =========================================================
+   OPENING HOURS TABLE
+   ========================================================= */
+.hours {
+  padding: 80px 0;
+}
+
+.hours__table {
+  width: 100%;
+  max-width: 700px;
+  margin: 0 auto;
+  border-collapse: collapse;
+  background: #fff;
+}
+
+.hours__table th,
+.hours__table td {
+  text-align: left;
+  padding: 12px 21px;
+  font-size: 16px;
+}
+
+.hours__table th {
+  background: var(--dark);
+  color: var(--gold);
+  height: 50px;
+}
+
+.hours__table td {
+  height: 50px;
+  border-bottom: 1px solid #e8dfd2;
+}
+
+/* =========================================================
+   IMAGE + 24/7 BADGE
+   position: relative on the parent lets the badge and the
+   overlay box sit on top of the picture (position: absolute)
+   ========================================================= */
+.showcase {
+  position: relative;
+  padding: 0 20px 80px;
+}
+
+.showcase__img {
+  width: 100%;
+  height: 380px;
+  object-fit: cover;
+  border-radius: 14px;
+}
+
+.badge {
+  position: absolute;
+  top: 25px;
+  right: 45px;           /* CHANGE: move the badge left/right */
+  width: 100px;
+  height: 100px;
+  background: #fff;
+  border-radius: 50%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  line-height: 1.2;
+}
+
+.badge strong {
+  font-size: 24px;
+  color: var(--dark);
+}
+
+.badge span {
+  font-size: 11px;
+  color: #7a6f63;
+  letter-spacing: 1px;
+}
+
+.overlay {
+  position: absolute;
+  bottom: 105px;         /* CHANGE: move the box up/down */
+  left: 45px;            /* CHANGE: move the box left/right */
+  width: 263px;
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 10px;
+  padding: 11px 20px 12px;
+}
+
+.overlay h3 {
+  font-size: 16px;
+  margin-bottom: 4px;
+}
+
+.overlay p {
+  color: var(--text-soft);
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+/* =========================================================
+   FOOTER
+   ========================================================= */
+.footer {
+  background: var(--dark);
+  padding-top: 50px;
+  color: var(--footer-text);
+}
+
+.footer__top {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+  padding-bottom: 30px;
+}
+
+.footer__col h4 {
+  color: var(--gold);
+  font-size: 18px;
+  margin-bottom: 12px;
+}
+
+.footer__col p,
+.footer__col a {
+  display: block;
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+.footer__col a:hover {
+  color: var(--gold);
+}
+
+.footer__bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 25px;
+  padding-bottom: 25px;
+}
+
+.footer__bottom p {
+  font-size: 13px;
+}
+
+.socials {
+  display: flex;
+  gap: 15px;
+}
+
+.socials a {
+  width: 34px;
+  height: 34px;
+  background: var(--social-bg);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 13px;
+  transition: background 0.2s, color 0.2s;
+}
+
+.socials a:hover {
+  background: var(--gold);
+  color: var(--dark);
+}
+
+/* =========================================================
+   RESPONSIVE (tablet and mobile)
+   ========================================================= */
+@media (max-width: 992px) {
+  .cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .about {
+    grid-template-columns: 1fr;
+  }
+  .features__grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .nav-links {
+    gap: 16px;
+  }
+  .logo {
+    font-size: 20px;
+  }
+  .hero h1 {
+    font-size: 34px;
+  }
+  .cards {
+    grid-template-columns: 1fr;
+  }
+  .footer__top,
+  .footer__bottom {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .overlay {
+    left: 30px;
+    bottom: 100px;
+  }
+}
