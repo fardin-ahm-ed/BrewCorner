@@ -6,10 +6,10 @@
 
 /* ---------- COLORS (CHANGE here once, it updates everywhere) ---------- */
 :root {
-  --gold: #e9b44c;        /* buttons, labels, prices */
-  --dark: #2e2622;        /* navbar, footer, headings */
+  --gold: #E9B44C;        /* buttons, labels, prices */
+  --dark: #2E2622;        /* navbar, footer, headings */
   --cream: #fbf6ef;       /* page background */
-  --beige: #f1e7d8;       /* menu section background */
+  --beige: #F1E7D8;       /* menu section background */
   --text-soft: #5a4f47;   /* paragraph text */
   --footer-text: #cfc6bb; /* footer text */
   --social-bg: #443c35;   /* social icon circles */
@@ -101,6 +101,7 @@ ul {
   position: sticky;
   top: 0;
   z-index: 100;
+  display: flex;
 }
 
 .navbar__inner {
@@ -114,6 +115,7 @@ ul {
   color: var(--gold);
   font-size: 26px;
   font-weight: 700;
+  display: flex;
 }
 
 .nav-links {
@@ -148,8 +150,8 @@ ul {
      The first part (rgba) is the dark layer on top of the picture;
      make 0.55 smaller for a lighter picture, bigger for darker. */
   background:
-    linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)),
-    url("images/hero.jpg") center / cover no-repeat;
+    linear-gradient(rgba(0, 0, 0, 0.59), rgba(0, 0, 0, 0.59)),
+    url("image/bg-image.avif") center / cover no-repeat;
 }
 
 .hero__tag {
@@ -239,6 +241,9 @@ ul {
 .card__icon {
   font-size: 40px;
   margin-bottom: 8px;
+  display: flex;
+  justify-content: center;
+ 
 }
 
 /* If you use a real picture inside a card, give it class="card__img" */
@@ -318,6 +323,7 @@ ul {
   margin: 0 auto;
   border-collapse: collapse;
   background: #fff;
+  /* border: 1px solid var(--dark); */
 }
 
 .hours__table th,
@@ -325,17 +331,19 @@ ul {
   text-align: left;
   padding: 12px 21px;
   font-size: 16px;
+  border: 1px solid var(--dark);
 }
 
 .hours__table th {
   background: var(--dark);
   color: var(--gold);
   height: 50px;
+
 }
 
 .hours__table td {
   height: 50px;
-  border-bottom: 1px solid #e8dfd2;
+  /* border-bottom: 1px solid #e8dfd2; */
 }
 
 /* =========================================================
@@ -417,6 +425,17 @@ ul {
   gap: 40px;
   padding-bottom: 30px;
 }
+.footer_brew{
+    display: flex;
+    
+    
+}
+.footer_brew img{
+    height: 18px;
+    width: 18px;                 
+    margin-top: 5px;
+}
+
 
 .footer__col h4 {
   color: var(--gold);
